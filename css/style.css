@@ -1,0 +1,357 @@
+body {width: 100%;}
+header {background-color: black;}
+.container {
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 20px;
+    text-align: center;
+    font-family: Avenir Next Rounded Std, sans-serif;
+}
+.number {
+    color: white;
+}
+.number p i {color: orange;}
+.core {
+    background-color: rgb(209, 227, 255);
+    padding: 25px;
+}
+.container-mobil-menu {
+    display: flex;
+    justify-content: space-between;
+}
+.logo {
+    color: rgb(3, 85, 204);
+    font-family: Avenir Next Rounded Std, sans-serif;
+    font-size: 25px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+.container-mobil-menu i {font-size: 30px;}
+.container-desktop-menu {display: none;}
+.repair {
+    background-color: rgb(209, 227, 255);
+    height: 100%;
+}
+.left-side {
+    max-width: 650px;
+    padding: 0px;
+    margin: auto;
+    padding-left: 30px;
+}
+.left-side h1 {
+    color: rgb(3, 85, 204);
+    font-family: Avenir Next Rounded Std, sans-serif;
+    font-size: 38px;
+    font-weight: bold;
+    max-width: 200px;
+}
+.left-side p {
+    max-width: 100%;
+    padding: 25px 0;
+    font-family: Myriad Pro, sans-serif;
+}
+
+.left-side button {
+    height: 40px;
+    width: 180px;
+    border: none;
+    color: white;
+    background-color: rgb(243, 122, 9);
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-family: Avenir Next Rounded Std, sans-serif;
+}
+.left-side button:hover {
+    background-color: rgb(207, 138, 9);
+    transition: .3s ease;
+    cursor: pointer;
+}
+.right-side img {
+    object-fit: cover;
+    max-width: 100vw;
+    padding-top: 20px;
+}
+.box, .box2 {
+    height: 30vh;
+    width: 20vw;
+    border: none;
+    box-shadow: 1px 1px 11px 1px rgba(0,0,0,0.75);
+    margin: auto;
+    margin-bottom: 20px;
+    border-radius: 3px;
+    min-width: 230px;
+    text-align: center;
+    padding-top: 50px;
+}
+.box, .box2 i {font-size: 50px;}
+.box h2 {
+    padding-top: 20px;
+    text-transform: capitalize;
+    font-family: Avenir Next Rounded Std, sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+}
+.box:hover {
+    cursor: pointer;
+    background-color: rgb(255, 138, 29);
+    color: white;
+    transition: .3s ease;
+}
+.container-section2 {padding-top: 50px;}
+.container-section2-1 {padding: 50px 70px;}
+.about-us {
+    margin: auto;
+}
+.about-us h2 {
+    text-transform: uppercase;
+    font-weight: bold;
+    font-family: Avenir Next Rounded Std, sans-serif;
+    font-size: 30px;
+}
+.about-us h4 {
+    width: 400px;
+    font-size: 20px;
+    font-family: Avenir Next Rounded Std, sans-serif;
+    padding-bottom: 10px;
+    padding-top: 15px;
+    max-width: 100%;
+}
+.about-us button {
+    height: 40px;
+    width: 180px;
+    border: none;
+    color: white;
+    background-color: rgb(10, 90, 205);
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-family: Avenir Next Rounded Std, sans-serif;
+    border: none;
+}
+.about-us button:hover{
+    color: rgb(10, 90, 205);
+    background-color: white;
+    border: 1px solid rgb(10, 90, 205);
+    cursor: pointer;
+    transition: .3s ease;
+}
+.about-us-photo img {
+    border-radius: 5px;
+    max-width: 100%;
+    padding-top: 50px;
+}
+.prof {background-color: rgb(209, 227, 255);}
+.container-section3 {padding: 50px;}
+.sitguy img {
+    width: 100%;
+    height: 100%;
+}
+.prof-text {
+    margin: auto;
+    max-width: 500px;
+}
+.prof-text h2 {
+    color: rgb(3, 85, 204);
+    font-weight: bold;
+    font-size: 30px;
+    font-family: Avenir Next Rounded Std, sans-serif;
+    max-width: 100%;
+}
+.prof-text p {
+    font-family: Avenir Next Rounded Std, sans-serif;
+    padding: 20px 0px;
+}
+.prof-text button {
+    height: 40px;
+    width: 180px;
+    border: none;
+    color: white;
+    background-color: rgb(243, 122, 9);
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-family: Avenir Next Rounded Std, sans-serif;
+}
+.prof-text button:hover {
+    background-color: rgb(207, 138, 9);
+    transition: .3s ease;
+    cursor: pointer;
+}
+.services h1 {
+    font-family: Avenir Next Rounded Std, sans-serif;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 30px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+.container-section4 {padding: 30px;}
+.box2 {
+    width: 350px;
+}
+.box2 h2 {
+    font-size: 20px;
+    text-transform: uppercase;
+    font-family: Avenir Next Rounded Std, sans-serif;
+    padding: 15px 0px;
+    font-weight: 600;
+}
+.box2:hover {
+    transform: scale(1.15);
+    transition: .3s ease;
+    background-color: orange;
+    cursor: pointer;
+    color: white;
+}
+.service-button {
+    height: 40px;
+    width: 180px;
+    border: none;
+    color: white;
+    background-color: rgb(10, 90, 205);
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-family: Avenir Next Rounded Std, sans-serif;
+    border: none;
+    margin-bottom: 100px;
+}
+.service-button:hover{
+    color: rgb(10, 90, 205);
+    background-color: white;
+    border: 1px solid rgb(10, 90, 205);
+    cursor: pointer;
+    transition: .3s ease;
+}
+.servicebtn {text-align: center;}
+.contact-us h1 {
+    text-align: center;
+    font-family: Avenir Next Rounded Std, sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding-bottom: 30px;
+}
+.form p input {
+    width: 100%;
+    height: 50px;
+    border-radius: 3px;
+    border: 0px solid gray;
+    background-color: rgb(245, 245, 245);
+    margin-bottom: 30px;
+}
+.map iframe {width: 100%;}
+footer {
+    background-color: rgb(10, 15, 67);
+    height: 100%;
+    text-align: center;
+}
+footer h1 {
+    font-size: 30px;
+    text-align: center;
+    font-family: Avenir Next Rounded Std, sans-serif;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+    padding: 50px 0px;
+}
+.footer-circle p {
+    color: white;
+    padding-top: 20px;
+    font-family: Avenir Next Rounded Std, sans-serif;
+    padding-bottom: 30px;
+}
+.footer-circle i {
+    padding-top: 20px;
+    font-size: 40px;
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    color: white;
+    background-color:rgb(10, 90, 205);
+}
+.footer-circle i:hover {
+    background-color: rgb(255, 138, 29);
+    cursor: pointer;
+    transition: .3s ease;
+}
+.follow-us {
+    text-transform: capitalize;
+    font-size: 25px;
+    color: white;
+    font-family: Avenir Next Rounded Std, sans-serif;
+    padding-bottom: 15px;
+}
+.follow-us-social {
+    font-size: 30px;
+    color: white;
+    text-align: center;
+    padding-bottom: 70px;
+}
+.follow-us-social a:hover {
+    color: rgb(225, 48, 108);
+    transition: .3s ease;
+}
+.follow-us-social i:hover {
+    color: cyan;
+    transition: .3s ease;
+}
+.follow-us-social b:hover {
+    color: rgb(66, 103, 178);
+    transition: .3s ease;
+}
+#copyright {
+    color: white;
+    padding: 25px 0px;
+    font-family: Avenir Next Rounded Std, sans-serif;
+}
+
+
+
+
+
+
+
+
+
+
+@media only screen and (min-width: 768px) {
+.container-mobil-menu {display: none;}
+.container-desktop-menu, ul {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+}
+.container-desktop-menu ul li {
+    font-family: Avenir Next Rounded Std, sans-serif;
+}
+.container-desktop-menu ul li a:hover {
+    color: rgb(3, 85, 204);
+    transition: .3s ease;
+}
+.container-section1 {
+    display: flex;
+    justify-content: space-evenly;    
+}
+.container-section2 {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 100px;
+}
+.container-section2-1 {
+    display: flex;
+    padding: 100px;
+    justify-content: space-evenly;
+}
+.container-section3 {display: flex;}
+.container-section4 {display: flex;}
+.container-section5 {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.form p input {width: 600px;}
+.map iframe {width: 600px;}
+#mesaj {height: 130px;}
+.container-section6 {
+    display: flex;
+    justify-content: space-around;
+}
